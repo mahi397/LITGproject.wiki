@@ -16,6 +16,7 @@ We've made the changes to our branch, say `dev` and now want to merge it into th
 It's simple:
 Click on `New Pull Request`. We can compare across branches and forks or both. 
 The base is whatever branch and fork you want to merge into.
+* Make sure everyone has `reviewed` the Pull request, before merging it into the `master`.
  
 
 Woo!
