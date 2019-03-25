@@ -11,7 +11,12 @@ New branches can be created via : `git branch branchNameyouwant`
 1. `git add .`
 2. `git commit -m "commit message"` (The commit messages could be a little descriptive for over-viewing, later).
 3. `git push -u origin branchName`
-* If you want to merge your changes to the master, make a Pull request(more on this later).
+* If you want to merge your changes to the master, make a Pull request.
+We've made the changes to our branch, say `dev` and now want to merge it into the `master`.   <br>
+It's simple:
+Click on `New Pull Request`. We can compare across branches and forks or both. 
+The base is whatever branch and fork you want to merge into.
+ 
 
 Woo!
 
