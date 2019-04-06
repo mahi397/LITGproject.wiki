@@ -7,4 +7,5 @@ Here are some useful resources:
 * [Web Forefront Tutorial](https://www.webforefront.com/django/)
 * [Exist API for mood tracking](https://exist.io/about/mood/)
 * [User authentication tutorial](https://wsvincent.com/django-user-authentication-tutorial-login-and-logout/)
+* [Django girls - template extending](https://tutorial.djangogirls.org/en/template_extending/)
 
