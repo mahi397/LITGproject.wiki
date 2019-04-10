@@ -8,4 +8,5 @@ Here are some useful resources:
 * [Exist API for mood tracking](https://exist.io/about/mood/)
 * [User authentication tutorial](https://wsvincent.com/django-user-authentication-tutorial-login-and-logout/)
 * [Django girls - template extending](https://tutorial.djangogirls.org/en/template_extending/)
+* [Creating SignUp view](https://simpleisbetterthancomplex.com/tutorial/2017/02/18/how-to-create-user-sign-up-view.html)
 
