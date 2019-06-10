@@ -10,4 +10,5 @@ Here are some useful resources:
 * [Django girls - template extending](https://tutorial.djangogirls.org/en/template_extending/)
 * [Creating SignUp view](https://simpleisbetterthancomplex.com/tutorial/2017/02/18/how-to-create-user-sign-up-view.html)
 * [Reset Password](https://wsvincent.com/django-user-authentication-tutorial-password-reset/)
+* [Making Home Page/Landing Page](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/Home_page)
 
